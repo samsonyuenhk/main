@@ -26,8 +26,7 @@ Please contact me at samsonyuen [at] hkbu.edu.hk. You can also visit my [webpage
 
 ## <i class="fas fa-graduation-cap"></i> Current projects
 
+- Youth politics in East Asia
 - Impact of Chinese developmental projects in the Global South
-- Economic insecurity and populism in East Asia
 - Demand diffusion in global protests
 - Pre-election mobilizations 
-- Consequences of countermobilizations
