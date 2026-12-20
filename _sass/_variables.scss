@@ -13,8 +13,11 @@ $paragraph-indent           : false; // true, false (default)
 $indent-var                 : 1.3em;
 
 /* system typefaces */
-$serif                      : Georgia, Times, serif;
-$sans-serif : "Inter", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$serif               : "Source Serif 4", Georgia, "Noto Serif TC", "PMingLiU", serif;
+$sans-serif          : "Source Sans 3", -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+
+$global-font-family  : $sans-serif;   // body text
+$header-font-family  : $serif;        // headings
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* sans serif typefaces */
