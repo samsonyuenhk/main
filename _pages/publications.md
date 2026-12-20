@@ -166,8 +166,8 @@ details.abstract .abstract-body {
   <div class="book-body">
     <p class="book-title">The Making of Leaderful Mobilization: Power and Contention in Hong Kong</p>
     <p class="book-meta">With Edmund W. Cheng · Cambridge Studies in Contentious Politics · Cambridge University Press, 2025</p>
-    <p class="award">Co-winner, 2026 Best Book Award, Democracy and Autocracy Section, American Political Science Association</p>
-    <p class="award">Co-winner, 2026 Distinguished Contribution to Scholarship (Book) Award, Political Sociology Section, American Sociological Association</p>
+    <p class="award">*Co-winner, 2026 Best Book Award, Democracy and Autocracy Section, American Political Science Association</p>
+    <p class="award">*Co-winner, 2026 Distinguished Contribution to Scholarship (Book) Award, Political Sociology Section, American Sociological Association</p>
     <details class="abstract"><summary>About the book</summary><div class="abstract-body">The past few decades saw the transformation of Hong Kong from a liberal enclave to a revolutionary crucible. <em>The Making of Leaderful Mobilization</em> takes you through the evolution of protests in this restive city, where ordinary citizens gradually emerged as the protagonists of contention in place of social movement organizations. The book presents a theory of mediated threat that illuminates how threat perceptions fueled shifting forms of mobilization – from brokered mobilization where organizations played guiding roles to leaderful mobilization driven by peer collaboration among the masses. Bringing together event analysis, opinion polls, interviews, and social media data, this book provides a thorough and methodical anatomy of Hong Kong’s contentious politics. It unveils the processes and mechanisms of collective action that likely prevailed in many contemporary social movements worldwide. Our temporal approach also uncovers the multiple pathways reshaping hybrid regimes, underscoring their resilience and fragility.</div></details>
     <p class="order">
       <a href="https://www.cambridge.org/9781009445856">Cambridge University Press</a>
